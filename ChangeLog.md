@@ -4,7 +4,6 @@
 
 -   \[Proposal\] : 建议添加彭錞的《约谈是个什么东西？》 [\#648](https://github.com/sikaozhe1997/Xin-Yue/issues/648)
 - \[Proposal\] 添加中青在线报道《动辄约谈 高校信息公开还要迈过几道坎》 [\#612](https://github.com/sikaozhe1997/Xin-Yue/issues/612)
-- \[Proposal\] 请求声明立场和境外势力划清界限 [\#606](https://github.com/sikaozhe1997/Xin-Yue/issues/606)
 - \[Proposal\] 建议把此事件，存到ZeroNet，和到ZeroNet讨论 [\#600](https://github.com/sikaozhe1997/Xin-Yue/issues/600)
 - \[Discussion\]如何用Github做信息整理的一点思考 [\#568](https://github.com/sikaozhe1997/Xin-Yue/issues/568)
 - \[Proposal\] 增加知识共享版权协议 [\#560](https://github.com/sikaozhe1997/Xin-Yue/issues/560)
