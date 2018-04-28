@@ -1,0 +1,80 @@
+# Change Log
+
+## [Unreleased](https://github.com/sikaozhe1997/Xin-Yue/tree/HEAD)
+
+**Implemented enhancements:**
+
+-   \[Proposal\] : 建议添加彭錞的《约谈是个什么东西？》 [\#648](https://github.com/sikaozhe1997/Xin-Yue/issues/648)
+- \[Proposal\] 添加中青在线报道《动辄约谈 高校信息公开还要迈过几道坎》 [\#612](https://github.com/sikaozhe1997/Xin-Yue/issues/612)
+- \[Proposal\] 请求声明立场和境外势力划清界限 [\#606](https://github.com/sikaozhe1997/Xin-Yue/issues/606)
+- \[Proposal\] 建议把此事件，存到ZeroNet，和到ZeroNet讨论 [\#600](https://github.com/sikaozhe1997/Xin-Yue/issues/600)
+- \[Discussion\]如何用Github做信息整理的一点思考 [\#568](https://github.com/sikaozhe1997/Xin-Yue/issues/568)
+- \[Proposal\] 增加知识共享版权协议 [\#560](https://github.com/sikaozhe1997/Xin-Yue/issues/560)
+- \[Discussion\]关于建立使用issue的规则和清理issue [\#542](https://github.com/sikaozhe1997/Xin-Yue/issues/542)
+- \[Proposal\] Link Checker [\#537](https://github.com/sikaozhe1997/Xin-Yue/issues/537)
+- \[Proposal\] Using Git-LFS for Hosting Videos [\#533](https://github.com/sikaozhe1997/Xin-Yue/issues/533)
+- \[Proposal\]希望有人可以帮忙改善一下gitpage [\#513](https://github.com/sikaozhe1997/Xin-Yue/issues/513)
+- Update README.md [\#626](https://github.com/sikaozhe1997/Xin-Yue/pull/626) ([vzxxbacq](https://github.com/vzxxbacq))
+
+**Fixed bugs:**
+
+- \[Bugfix\] Wikilink on 沈阳事件.md [\#557](https://github.com/sikaozhe1997/Xin-Yue/issues/557)
+
+**Merged pull requests:**
+
+- Fixed a typo [\#719](https://github.com/sikaozhe1997/Xin-Yue/pull/719) ([CptGit](https://github.com/CptGit))
+- add 《岳昕：新年献词 | 2017的三个追问》 [\#712](https://github.com/sikaozhe1997/Xin-Yue/pull/712) ([wql7013](https://github.com/wql7013))
+- 添加评论文章：我所认识的木田同学 [\#707](https://github.com/sikaozhe1997/Xin-Yue/pull/707) ([sibido](https://github.com/sibido))
+- Hide a dead link and add the link of new article to README [\#665](https://github.com/sikaozhe1997/Xin-Yue/pull/665) ([MOfiths](https://github.com/MOfiths))
+- 添加中国青年报的评论报道 [\#661](https://github.com/sikaozhe1997/Xin-Yue/pull/661) ([erDaren](https://github.com/erDaren))
+- Update README.md [\#656](https://github.com/sikaozhe1997/Xin-Yue/pull/656) ([MOfiths](https://github.com/MOfiths))
+- update 沈岿：《学校约谈指南》第三稿及修改说明 [\#653](https://github.com/sikaozhe1997/Xin-Yue/pull/653) ([wql7013](https://github.com/wql7013))
+- Add prof.彭錞's 约谈是个什么东西. [\#651](https://github.com/sikaozhe1997/Xin-Yue/pull/651) ([MOfiths](https://github.com/MOfiths))
+- Update README.md [\#650](https://github.com/sikaozhe1997/Xin-Yue/pull/650) ([infinnie](https://github.com/infinnie))
+- 增加gitignore [\#634](https://github.com/sikaozhe1997/Xin-Yue/pull/634) ([frozenL](https://github.com/frozenL))
+- Add gitalk for static blog~ [\#627](https://github.com/sikaozhe1997/Xin-Yue/pull/627) ([l-hammer](https://github.com/l-hammer))
+- README.md [\#625](https://github.com/sikaozhe1997/Xin-Yue/pull/625) ([frozenL](https://github.com/frozenL))
+- 添加issues template 内容。 [\#616](https://github.com/sikaozhe1997/Xin-Yue/pull/616) ([SniperChen](https://github.com/SniperChen))
+- \[modify\]: improve .travis file. Use a recursive way to check Markdown links [\#601](https://github.com/sikaozhe1997/Xin-Yue/pull/601) ([zihengCat](https://github.com/zihengCat))
+- 建立新的静态页面 [\#584](https://github.com/sikaozhe1997/Xin-Yue/pull/584) ([zhaobenx](https://github.com/zhaobenx))
+- 根据 \#542 更新一些issue模板 [\#581](https://github.com/sikaozhe1997/Xin-Yue/pull/581) ([zhaobenx](https://github.com/zhaobenx))
+- 修改备注 [\#577](https://github.com/sikaozhe1997/Xin-Yue/pull/577) ([pi11n0tgates](https://github.com/pi11n0tgates))
+- 去掉windows环境的非法路径字符 [\#567](https://github.com/sikaozhe1997/Xin-Yue/pull/567) ([vzxxbacq](https://github.com/vzxxbacq))
+- add this link to bitcoin cash blockchain [\#565](https://github.com/sikaozhe1997/Xin-Yue/pull/565) ([Time02](https://github.com/Time02))
+- Link Checker with Travis [\#553](https://github.com/sikaozhe1997/Xin-Yue/pull/553) ([juliosueiras](https://github.com/juliosueiras))
+- 建立issue模板 [\#544](https://github.com/sikaozhe1997/Xin-Yue/pull/544) ([zhaobenx](https://github.com/zhaobenx))
+- 添加  23日匿名者声援岳昕字报 [\#525](https://github.com/sikaozhe1997/Xin-Yue/pull/525) ([pi11n0tgates](https://github.com/pi11n0tgates))
+- 增加两份材料 [\#512](https://github.com/sikaozhe1997/Xin-Yue/pull/512) ([Homer-G](https://github.com/Homer-G))
+- Create 那些珍贵的年轻人.md [\#452](https://github.com/sikaozhe1997/Xin-Yue/pull/452) ([LittlePrinces](https://github.com/LittlePrinces))
+- Update and rename 版权 to 版权.md [\#429](https://github.com/sikaozhe1997/Xin-Yue/pull/429) ([weiranx](https://github.com/weiranx))
+- Update 人民日报评论：如何聆听“年轻的声音”？ | 锐评.md [\#420](https://github.com/sikaozhe1997/Xin-Yue/pull/420) ([wgsjack199213](https://github.com/wgsjack199213))
+- Create 让高校信息公开与学生管理回归法治轨道.md [\#419](https://github.com/sikaozhe1997/Xin-Yue/pull/419) ([wgsjack199213](https://github.com/wgsjack199213))
+- replace half-width comma to full-width comma [\#403](https://github.com/sikaozhe1997/Xin-Yue/pull/403) ([xlfsummer](https://github.com/xlfsummer))
+- Merge pull request \#1 from sikaozhe1997/master [\#370](https://github.com/sikaozhe1997/Xin-Yue/pull/370) ([daniel94104](https://github.com/daniel94104))
+- Update README.md [\#362](https://github.com/sikaozhe1997/Xin-Yue/pull/362) ([zxf969175364](https://github.com/zxf969175364))
+- 添加人民日报评论 如何聆听“年轻的声音”？ | 锐评 [\#355](https://github.com/sikaozhe1997/Xin-Yue/pull/355) ([IIzzaya](https://github.com/IIzzaya))
+- Sorry, correct the wrong url [\#351](https://github.com/sikaozhe1997/Xin-Yue/pull/351) ([DayChan](https://github.com/DayChan))
+- Edit 现场link ,cuz the PKU bbs cannot be accessed without PKU IP just now [\#346](https://github.com/sikaozhe1997/Xin-Yue/pull/346) ([DayChan](https://github.com/DayChan))
+- 修复索引失败ORZ [\#338](https://github.com/sikaozhe1997/Xin-Yue/pull/338) ([zhaobenx](https://github.com/zhaobenx))
+- 添加黄河清的公开信 [\#331](https://github.com/sikaozhe1997/Xin-Yue/pull/331) ([Homer-G](https://github.com/Homer-G))
+- Fix typos [\#289](https://github.com/sikaozhe1997/Xin-Yue/pull/289) ([sparanoid](https://github.com/sparanoid))
+- 增加维基百科“沈阳事件”词条 [\#272](https://github.com/sikaozhe1997/Xin-Yue/pull/272) ([liruqi](https://github.com/liruqi))
+-  增加gitpage的索引功能，从而在github.io/Xin-Yue的根目录可以显示目前收集的全部网页 [\#254](https://github.com/sikaozhe1997/Xin-Yue/pull/254) ([zhaobenx](https://github.com/zhaobenx))
+- 添加4.8邓同学被约谈现场文章截图，以及readme文件中添加该图片链接 [\#228](https://github.com/sikaozhe1997/Xin-Yue/pull/228) ([DayChan](https://github.com/DayChan))
+- delete unnecessary .DS\_store files and add .gitignore [\#192](https://github.com/sikaozhe1997/Xin-Yue/pull/192) ([hangim](https://github.com/hangim))
+- 添加《申请公开信息事件经过（量产基地）.md》，梳理整个事件的经过，有助于了解事件的来龙去脉 [\#167](https://github.com/sikaozhe1997/Xin-Yue/pull/167) ([zhanggenex](https://github.com/zhanggenex))
+- 岳昕已被删除的年初公众号文章 [\#162](https://github.com/sikaozhe1997/Xin-Yue/pull/162) ([lhuyuel](https://github.com/lhuyuel))
+- English translation of the open letter [\#133](https://github.com/sikaozhe1997/Xin-Yue/pull/133) ([cbeuw](https://github.com/cbeuw))
+- 原‘外国语学院情况说明’链接点击无效 [\#123](https://github.com/sikaozhe1997/Xin-Yue/pull/123) ([frozenL](https://github.com/frozenL))
+- 删掉没用python相关的gitignore文件 [\#99](https://github.com/sikaozhe1997/Xin-Yue/pull/99) ([zhaobenx](https://github.com/zhaobenx))
+- 添加外国语学院的情况说明 [\#98](https://github.com/sikaozhe1997/Xin-Yue/pull/98) ([wan9wu](https://github.com/wan9wu))
+- 添加中文名md文件 [\#55](https://github.com/sikaozhe1997/Xin-Yue/pull/55) ([borzhang](https://github.com/borzhang))
+- 添加html [\#52](https://github.com/sikaozhe1997/Xin-Yue/pull/52) ([fanyifanbumaimeng](https://github.com/fanyifanbumaimeng))
+- 在 README 中增加被删以及可能被删的网站的备份链接 [\#51](https://github.com/sikaozhe1997/Xin-Yue/pull/51) ([Jayloveu](https://github.com/Jayloveu))
+- 增加一篇推送的网页镜像 [\#43](https://github.com/sikaozhe1997/Xin-Yue/pull/43) ([Jayloveu](https://github.com/Jayloveu))
+- add readme for markdown version [\#28](https://github.com/sikaozhe1997/Xin-Yue/pull/28) ([StrangeCloud9](https://github.com/StrangeCloud9))
+- 添加辅导员回复 [\#22](https://github.com/sikaozhe1997/Xin-Yue/pull/22) ([RicardoWang99](https://github.com/RicardoWang99))
+
+
+
+\* *This Change Log was automatically generated by [github_changelog_generator](https://github.com/skywinder/Github-Changelog-Generator)*
