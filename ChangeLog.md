@@ -1,7 +1,5 @@
 # Change Log
 
-## [Unreleased](https://github.com/sikaozhe1997/Xin-Yue/tree/HEAD)
-
 **Implemented enhancements:**
 
 -   \[Proposal\] : 建议添加彭錞的《约谈是个什么东西？》 [\#648](https://github.com/sikaozhe1997/Xin-Yue/issues/648)
